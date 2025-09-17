@@ -1,0 +1,186 @@
+03/8/2025 09:22:37: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 67148 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 09:22:37: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 09:22:37: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 09:22:44: AM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 09:22:46: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 9.188 seconds (process running for 10.303)
+03/8/2025 09:24:43: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 70116 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 09:24:43: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 09:24:43: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 09:24:48: AM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 09:24:49: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 7.182 seconds (process running for 7.976)
+03/8/2025 09:25:50: AM [http-nio-8081-exec-8] INFO  c.b.bookstore.aop.AspectConfig -- executing execution(ServerResponse com.bookstore.bookstore.controller.BookController.createBank(BookRequest)) 
+03/8/2025 09:25:50: AM [http-nio-8081-exec-8] INFO  c.b.bookstore.aop.AspectConfig -- complete execution execution(ServerResponse com.bookstore.bookstore.controller.BookController.createBank(BookRequest)) is ServerResponse(httpStatus=200 OK, success=true, message=Book Created Successfully, data=null, timestamp=2025-08-03T09:25:50.910651100, statusCode=null)
+03/8/2025 09:25:50: AM [http-nio-8081-exec-8] INFO  c.b.bookstore.aop.AspectConfig -- time taken by execution(ServerResponse com.bookstore.bookstore.controller.BookController.createBank(BookRequest)) is 30
+03/8/2025 09:25:50: AM [http-nio-8081-exec-8] INFO  c.b.bookstore.aop.AspectConfig -- executing around execution(ServerResponse com.bookstore.bookstore.controller.BookController.createBank(BookRequest)) is ServerResponse(httpStatus=200 OK, success=true, message=Book Created Successfully, data=null, timestamp=2025-08-03T09:25:50.910651100, statusCode=null)
+03/8/2025 09:42:05: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 64804 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 09:42:05: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 09:42:05: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 09:42:16: AM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 09:42:18: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 14.498 seconds (process running for 16.444)
+03/8/2025 10:56:51: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 64524 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 10:56:51: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 10:56:51: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 10:56:59: AM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 10:57:01: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 10.67 seconds (process running for 12.382)
+03/8/2025 10:57:35: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 23660 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 10:57:35: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 10:57:35: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 10:57:43: AM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 10:57:44: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 10.342 seconds (process running for 12.192)
+03/8/2025 10:59:20: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 24156 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 10:59:20: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 10:59:20: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 10:59:28: AM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 10:59:30: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 10.71 seconds (process running for 12.121)
+03/8/2025 11:01:26: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 46652 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 11:01:26: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 11:01:26: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 11:01:35: AM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 11:01:37: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 13.603 seconds (process running for 15.647)
+03/8/2025 11:11:46: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 70924 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 11:11:46: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 11:11:46: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 11:11:56: AM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 11:11:58: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 13.673 seconds (process running for 16.485)
+03/8/2025 11:14:04: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 60796 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 11:14:04: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 11:14:04: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 11:14:10: AM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 11:14:12: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 9.052 seconds (process running for 10.486)
+03/8/2025 11:16:42: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 50324 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 11:16:42: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 11:16:42: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 11:16:49: AM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 11:16:50: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 9.439 seconds (process running for 10.879)
+03/8/2025 11:17:47: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 72972 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 11:17:47: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 11:17:47: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 11:17:54: AM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 11:17:56: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 9.429 seconds (process running for 11.365)
+03/8/2025 11:25:20: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 73120 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 11:25:20: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 11:25:20: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 11:25:27: AM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 11:25:29: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 9.648 seconds (process running for 11.178)
+03/8/2025 11:30:48: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 57684 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 11:30:48: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 11:30:48: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 11:30:54: AM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 11:30:56: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 8.837 seconds (process running for 10.139)
+03/8/2025 11:37:20: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 58364 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 11:37:20: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 11:37:20: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 11:37:28: AM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 11:37:29: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 9.98 seconds (process running for 11.877)
+03/8/2025 11:55:50: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 37364 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 11:55:50: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 11:55:50: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 11:55:58: AM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 11:56:00: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 11.138 seconds (process running for 12.764)
+03/8/2025 12:22:32: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 12688 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 12:22:32: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 12:22:32: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 12:22:39: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 12:22:42: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 11.615 seconds (process running for 13.246)
+03/8/2025 12:24:07: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 62600 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 12:24:07: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 12:24:07: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 12:24:13: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 12:24:14: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 8.219 seconds (process running for 9.436)
+03/8/2025 12:30:37: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 77308 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 12:30:37: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 12:30:37: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 12:30:48: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 12:30:50: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 15.225 seconds (process running for 16.754)
+03/8/2025 12:38:47: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 71180 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 12:38:47: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 12:38:47: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 12:38:55: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 12:38:56: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 10.46 seconds (process running for 12.135)
+03/8/2025 12:42:00: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 56772 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 12:42:00: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 12:42:00: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 12:42:10: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 12:42:13: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 14.685 seconds (process running for 16.682)
+03/8/2025 12:44:17: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 75360 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 12:44:17: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 12:44:17: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 12:44:23: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 12:44:25: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 8.844 seconds (process running for 10.057)
+03/8/2025 12:44:52: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 27656 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 12:44:52: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 12:44:52: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 12:44:59: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 12:45:00: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 9.254 seconds (process running for 10.401)
+03/8/2025 12:58:49: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 75908 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 12:58:49: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 12:58:49: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 12:59:00: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 12:59:02: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 14.092 seconds (process running for 16.024)
+03/8/2025 02:12:11: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 76520 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 02:12:11: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 02:12:11: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 02:12:20: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 02:12:21: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 10.695 seconds (process running for 11.995)
+03/8/2025 02:12:57: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 66516 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 02:12:57: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 02:12:57: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 02:13:06: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 02:13:08: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 13.283 seconds (process running for 15.097)
+03/8/2025 05:12:22: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 69820 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 05:12:22: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 05:12:22: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 05:12:33: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 05:12:35: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 14.605 seconds (process running for 16.697)
+03/8/2025 05:15:10: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 56796 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 05:15:10: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 05:15:10: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 05:15:19: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 05:15:21: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 12.303 seconds (process running for 13.776)
+03/8/2025 05:16:38: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 71624 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 05:16:38: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 05:16:38: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 05:16:45: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 05:16:46: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 9.5 seconds (process running for 11.416)
+03/8/2025 05:20:04: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 70100 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 05:20:04: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 05:20:04: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 05:20:11: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 05:20:12: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 9.767 seconds (process running for 11.623)
+03/8/2025 05:20:16: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 73496 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 05:20:16: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 05:20:16: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 05:20:21: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 05:20:22: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 6.971 seconds (process running for 8.253)
+03/8/2025 05:21:11: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 79756 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 05:21:11: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 05:21:11: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 05:21:17: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 05:21:56: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 76916 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 05:21:56: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 05:21:56: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 05:22:01: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 05:32:57: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 70580 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 05:32:57: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 05:32:57: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 05:33:07: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 05:33:10: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 13.747 seconds (process running for 15.157)
+03/8/2025 05:36:07: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 17820 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 05:36:07: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 05:36:07: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 05:36:12: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 05:36:14: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 7.627 seconds (process running for 9.103)
+03/8/2025 05:38:39: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 72256 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 05:38:39: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 05:38:39: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 05:38:48: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 05:38:49: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 11.529 seconds (process running for 13.094)
+03/8/2025 05:47:56: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 49284 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 05:47:56: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 05:47:56: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 05:48:02: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+03/8/2025 05:48:04: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 8.972 seconds (process running for 10.458)
+03/8/2025 09:37:08: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 81588 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+03/8/2025 09:37:08: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+03/8/2025 09:37:08: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+03/8/2025 09:37:13: PM [main] INFO  c.b.b.redis.config.RedisConfig -- Redis properties : RedisProperties(enabled=true, host=localhost, port=6379, password=null, database=0, connectionTimeout=1000, readTimeout=3000, pool=RedisProperties.Pool(maxIdle=25, minIdle=5, maxTotal=50, maxWaitMillis=10000, testOnBorrow=true, testOnReturn=true, testWhileIdle=true, blockedWhenExhausted=true, numTestsPerEvictionRun=-1, minEvictableIdleTimeMillis=60000, timeBetweenEvictionRunsMillis=30000))

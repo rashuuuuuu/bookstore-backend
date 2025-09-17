@@ -1,0 +1,54 @@
+14/8/2025 01:50:35: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 24808 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+14/8/2025 01:50:35: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+14/8/2025 01:50:35: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+14/8/2025 01:50:45: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+14/8/2025 01:50:46: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 12.309 seconds (process running for 14.217)
+14/8/2025 02:33:40: PM [main] INFO  c.b.b.controller.BookControllerTest -- Starting BookControllerTest using Java 24.0.1 with PID 2764 (started by User in C:\Users\User\Desktop\study\bookstore)
+14/8/2025 02:33:40: PM [main] DEBUG c.b.b.controller.BookControllerTest -- Running with Spring Boot v3.5.4, Spring v6.2.9
+14/8/2025 02:33:40: PM [main] INFO  c.b.b.controller.BookControllerTest -- The following 1 profile is active: "develop"
+14/8/2025 02:33:56: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+14/8/2025 02:33:57: PM [main] INFO  c.b.b.controller.BookControllerTest -- Started BookControllerTest in 17.224 seconds (process running for 69.6)
+14/8/2025 02:36:22: PM [main] INFO  c.b.b.controller.BookControllerTest -- Starting BookControllerTest using Java 24.0.1 with PID 6100 (started by User in C:\Users\User\Desktop\study\bookstore)
+14/8/2025 02:36:22: PM [main] DEBUG c.b.b.controller.BookControllerTest -- Running with Spring Boot v3.5.4, Spring v6.2.9
+14/8/2025 02:36:22: PM [main] INFO  c.b.b.controller.BookControllerTest -- The following 1 profile is active: "develop"
+14/8/2025 02:36:36: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+14/8/2025 02:36:37: PM [main] INFO  c.b.b.controller.BookControllerTest -- Started BookControllerTest in 14.907 seconds (process running for 70.268)
+14/8/2025 02:41:22: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 27320 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+14/8/2025 02:41:22: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+14/8/2025 02:41:22: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+14/8/2025 02:41:28: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+14/8/2025 02:41:29: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 8.201 seconds (process running for 10.051)
+14/8/2025 02:43:14: PM [main] INFO  c.b.b.controller.BookControllerTest -- Starting BookControllerTest using Java 24.0.1 with PID 28896 (started by User in C:\Users\User\Desktop\study\bookstore)
+14/8/2025 02:43:14: PM [main] DEBUG c.b.b.controller.BookControllerTest -- Running with Spring Boot v3.5.4, Spring v6.2.9
+14/8/2025 02:43:14: PM [main] INFO  c.b.b.controller.BookControllerTest -- The following 1 profile is active: "develop"
+14/8/2025 02:43:32: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+14/8/2025 02:43:34: PM [main] INFO  c.b.b.controller.BookControllerTest -- Started BookControllerTest in 20.547 seconds (process running for 78.111)
+14/8/2025 02:43:36: PM [main] INFO  c.b.bookstore.aop.AspectConfig -- executing execution(ServerResponse com.bookstore.bookstore.controller.BookController.createBank(BookRequest)) 
+14/8/2025 02:43:36: PM [main] ERROR c.b.bookstore.aop.AspectConfig -- could not execute statement [Column 'category' cannot be null] [insert into book (author,book_code,category,description,icon,name,price,publisher,status) values (?,?,?,?,?,?,?,?,?)]; SQL [insert into book (author,book_code,category,description,icon,name,price,publisher,status) values (?,?,?,?,?,?,?,?,?)]; constraint [null]
+14/8/2025 02:43:36: PM [main] INFO  c.b.bookstore.aop.AspectConfig -- executing around execution(ServerResponse com.bookstore.bookstore.controller.BookController.createBank(BookRequest)) is null
+14/8/2025 02:47:35: PM [main] INFO  c.b.b.controller.BookControllerTest -- Starting BookControllerTest using Java 24.0.1 with PID 4120 (started by User in C:\Users\User\Desktop\study\bookstore)
+14/8/2025 02:47:35: PM [main] DEBUG c.b.b.controller.BookControllerTest -- Running with Spring Boot v3.5.4, Spring v6.2.9
+14/8/2025 02:47:35: PM [main] INFO  c.b.b.controller.BookControllerTest -- The following 1 profile is active: "develop"
+14/8/2025 02:47:52: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+14/8/2025 02:47:52: PM [main] INFO  c.b.b.controller.BookControllerTest -- Started BookControllerTest in 18.019 seconds (process running for 72.005)
+14/8/2025 02:47:53: PM [main] INFO  c.b.bookstore.aop.AspectConfig -- executing execution(ServerResponse com.bookstore.bookstore.controller.BookController.createBank(BookRequest)) 
+14/8/2025 02:47:53: PM [main] ERROR c.b.bookstore.aop.AspectConfig -- could not execute statement [Column 'category' cannot be null] [insert into book (author,book_code,category,description,icon,name,price,publisher,status) values (?,?,?,?,?,?,?,?,?)]; SQL [insert into book (author,book_code,category,description,icon,name,price,publisher,status) values (?,?,?,?,?,?,?,?,?)]; constraint [null]
+14/8/2025 02:47:53: PM [main] INFO  c.b.bookstore.aop.AspectConfig -- executing around execution(ServerResponse com.bookstore.bookstore.controller.BookController.createBank(BookRequest)) is null
+14/8/2025 02:50:29: PM [main] INFO  c.b.b.controller.BookControllerTest -- Starting BookControllerTest using Java 24.0.1 with PID 30352 (started by User in C:\Users\User\Desktop\study\bookstore)
+14/8/2025 02:50:29: PM [main] DEBUG c.b.b.controller.BookControllerTest -- Running with Spring Boot v3.5.4, Spring v6.2.9
+14/8/2025 02:50:29: PM [main] INFO  c.b.b.controller.BookControllerTest -- The following 1 profile is active: "develop"
+14/8/2025 02:50:43: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+14/8/2025 02:50:43: PM [main] INFO  c.b.b.controller.BookControllerTest -- Started BookControllerTest in 15.108 seconds (process running for 70.197)
+14/8/2025 02:50:44: PM [main] INFO  c.b.bookstore.aop.AspectConfig -- executing execution(ServerResponse com.bookstore.bookstore.controller.BookController.createBank(BookRequest)) 
+14/8/2025 02:50:44: PM [main] INFO  c.b.bookstore.aop.AspectConfig -- complete execution execution(ServerResponse com.bookstore.bookstore.controller.BookController.createBank(BookRequest)) is ServerResponse(httpStatus=200 OK, success=true, message=Book Created Successfully, data=null, statusCode=null)
+14/8/2025 02:50:44: PM [main] INFO  c.b.bookstore.aop.AspectConfig -- time taken by execution(ServerResponse com.bookstore.bookstore.controller.BookController.createBank(BookRequest)) is 45
+14/8/2025 02:50:44: PM [main] INFO  c.b.bookstore.aop.AspectConfig -- executing around execution(ServerResponse com.bookstore.bookstore.controller.BookController.createBank(BookRequest)) is ServerResponse(httpStatus=200 OK, success=true, message=Book Created Successfully, data=null, statusCode=null)
+14/8/2025 02:56:00: PM [main] INFO  c.b.b.controller.BookControllerTest -- Starting BookControllerTest using Java 24.0.1 with PID 2440 (started by User in C:\Users\User\Desktop\study\bookstore)
+14/8/2025 02:56:00: PM [main] DEBUG c.b.b.controller.BookControllerTest -- Running with Spring Boot v3.5.4, Spring v6.2.9
+14/8/2025 02:56:00: PM [main] INFO  c.b.b.controller.BookControllerTest -- The following 1 profile is active: "develop"
+14/8/2025 02:56:16: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+14/8/2025 02:56:16: PM [main] INFO  c.b.b.controller.BookControllerTest -- Started BookControllerTest in 16.754 seconds (process running for 72.601)
+14/8/2025 02:56:17: PM [main] INFO  c.b.bookstore.aop.AspectConfig -- executing execution(ServerResponse com.bookstore.bookstore.controller.BookController.createBank(BookRequest)) 
+14/8/2025 02:56:17: PM [main] INFO  c.b.bookstore.aop.AspectConfig -- complete execution execution(ServerResponse com.bookstore.bookstore.controller.BookController.createBank(BookRequest)) is ServerResponse(httpStatus=200 OK, success=true, message=Book Created Successfully, data=null, statusCode=null)
+14/8/2025 02:56:17: PM [main] INFO  c.b.bookstore.aop.AspectConfig -- time taken by execution(ServerResponse com.bookstore.bookstore.controller.BookController.createBank(BookRequest)) is 66
+14/8/2025 02:56:17: PM [main] INFO  c.b.bookstore.aop.AspectConfig -- executing around execution(ServerResponse com.bookstore.bookstore.controller.BookController.createBank(BookRequest)) is ServerResponse(httpStatus=200 OK, success=true, message=Book Created Successfully, data=null, statusCode=null)

@@ -1,0 +1,6 @@
+30/7/2025 03:34:49: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 62692 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+30/7/2025 03:34:49: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "mysql"
+30/7/2025 03:34:55: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 5.869 seconds (process running for 6.658)
+30/7/2025 03:35:08: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 63176 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+30/7/2025 03:35:08: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "mysql"
+30/7/2025 03:35:16: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 8.728 seconds (process running for 11.016)

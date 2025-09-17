@@ -1,0 +1,162 @@
+31/7/2025 01:48:58: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 51412 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 01:48:58: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 01:48:58: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+31/7/2025 01:49:07: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 10.555 seconds (process running for 11.739)
+31/7/2025 01:49:38: AM [http-nio-8081-exec-2] INFO  c.b.bookstore.aop.AspectConfig -- executing getAllBooks
+31/7/2025 01:53:02: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 36516 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 01:53:02: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 01:53:02: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+31/7/2025 01:53:07: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 6.083 seconds (process running for 7.056)
+31/7/2025 01:53:27: AM [http-nio-8081-exec-7] INFO  c.b.bookstore.aop.AspectConfig -- executing execution(ServerResponse com.bookstore.bookstore.controller.BookController.getAllBooks(int,int,String,String))
+31/7/2025 01:55:30: AM [http-nio-8081-exec-5] INFO  c.b.bookstore.aop.AspectConfig -- executing execution(ServerResponse com.bookstore.bookstore.controller.BookController.getAllBooks(int,int,String,String))
+31/7/2025 02:05:21: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 47820 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 02:05:21: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 02:05:21: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+31/7/2025 02:05:30: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 9.963 seconds (process running for 10.893)
+31/7/2025 02:05:38: AM [http-nio-8081-exec-4] INFO  c.b.bookstore.aop.AspectConfig -- executing execution(ServerResponse com.bookstore.bookstore.controller.BookController.getAllBooks(int,int,String,String))
+31/7/2025 02:05:38: AM [http-nio-8081-exec-4] INFO  c.b.bookstore.aop.AspectConfig -- complete execution execution(ServerResponse com.bookstore.bookstore.controller.BookController.getAllBooks(int,int,String,String))
+31/7/2025 02:07:49: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 64764 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 02:07:49: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 02:07:49: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+31/7/2025 02:07:54: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 5.489 seconds (process running for 6.412)
+31/7/2025 02:08:02: AM [http-nio-8081-exec-5] INFO  c.b.bookstore.aop.AspectConfig -- executing execution(ServerResponse com.bookstore.bookstore.controller.BookController.getAllBooks(int,int,String,String))
+31/7/2025 02:08:02: AM [http-nio-8081-exec-5] INFO  c.b.bookstore.aop.AspectConfig -- complete execution execution(ServerResponse com.bookstore.bookstore.controller.BookController.getAllBooks(int,int,String,String))
+31/7/2025 02:14:15: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 26220 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 02:14:15: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 02:14:15: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+31/7/2025 02:14:22: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 7.586 seconds (process running for 8.507)
+31/7/2025 02:14:34: AM [http-nio-8081-exec-1] INFO  c.b.bookstore.aop.AspectConfig -- executing execution(ServerResponse com.bookstore.bookstore.controller.BookController.getAllBooks(int,int,String,String))
+31/7/2025 02:14:34: AM [http-nio-8081-exec-1] INFO  c.b.bookstore.aop.AspectConfig -- complete execution execution(ServerResponse com.bookstore.bookstore.controller.BookController.getAllBooks(int,int,String,String))
+31/7/2025 02:14:34: AM [http-nio-8081-exec-1] INFO  c.b.bookstore.aop.AspectConfig -- time taken byexecution(ServerResponse com.bookstore.bookstore.controller.BookController.getAllBooks(int,int,String,String)) is 141
+31/7/2025 02:32:03: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 54428 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 02:32:03: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 02:32:03: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+31/7/2025 02:32:09: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 6.709 seconds (process running for 7.695)
+31/7/2025 02:32:14: AM [http-nio-8081-exec-6] INFO  c.b.bookstore.aop.AspectConfig -- executing execution(ServerResponse com.bookstore.bookstore.controller.BookController.getAllBooks(int,int,String,String)) 
+31/7/2025 02:32:14: AM [http-nio-8081-exec-6] INFO  c.b.bookstore.aop.AspectConfig -- executing around execution(ServerResponse com.bookstore.bookstore.service.impl.BookServiceImpl.getAllBooks(Pageable)) is ServerResponse(httpStatus=200 OK, success=true, message=Books Found Successfully, data=[BookResponse(bookName=life time of happiness, author=rashmita, category=sucess, price=20000.0, status=DELETED), BookResponse(bookName=Sorrow in my heart, author=pranima, category=sucess, price=20000.0, status=CREATED), BookResponse(bookName=summary of my life, author=rashmita, category=sucess, price=20000.0, status=CREATED), BookResponse(bookName=my success story, author=pranima, category=sucess, price=20000.0, status=CREATED), BookResponse(bookName=summary of my life, author=rashmita, category=sucess, price=20000.0, status=CREATED), BookResponse(bookName=summary of my life, author=rashmita, category=sucess, price=20000.0, status=CREATED)], timestamp=2025-07-31T02:32:14.228247300, statusCode=null)
+31/7/2025 02:32:14: AM [http-nio-8081-exec-6] INFO  c.b.bookstore.aop.AspectConfig -- complete execution execution(ServerResponse com.bookstore.bookstore.controller.BookController.getAllBooks(int,int,String,String)) is ServerResponse(httpStatus=200 OK, success=true, message=Books Found Successfully, data=[BookResponse(bookName=life time of happiness, author=rashmita, category=sucess, price=20000.0, status=DELETED), BookResponse(bookName=Sorrow in my heart, author=pranima, category=sucess, price=20000.0, status=CREATED), BookResponse(bookName=summary of my life, author=rashmita, category=sucess, price=20000.0, status=CREATED), BookResponse(bookName=my success story, author=pranima, category=sucess, price=20000.0, status=CREATED), BookResponse(bookName=summary of my life, author=rashmita, category=sucess, price=20000.0, status=CREATED), BookResponse(bookName=summary of my life, author=rashmita, category=sucess, price=20000.0, status=CREATED)], timestamp=2025-07-31T02:32:14.228247300, statusCode=null)
+31/7/2025 02:32:14: AM [http-nio-8081-exec-6] INFO  c.b.bookstore.aop.AspectConfig -- time taken by execution(ServerResponse com.bookstore.bookstore.controller.BookController.getAllBooks(int,int,String,String)) is 224
+31/7/2025 09:44:35: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 48768 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 09:44:35: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 09:44:35: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+31/7/2025 09:44:42: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 7.902 seconds (process running for 9.756)
+31/7/2025 09:45:04: AM [http-nio-8081-exec-1] INFO  c.b.bookstore.aop.AspectConfig -- executing execution(ServerResponse com.bookstore.bookstore.controller.BookController.getAllBooks(int,int,String,String)) 
+31/7/2025 09:45:04: AM [http-nio-8081-exec-1] INFO  c.b.bookstore.aop.AspectConfig -- complete execution execution(ServerResponse com.bookstore.bookstore.controller.BookController.getAllBooks(int,int,String,String)) is ServerResponse(httpStatus=200 OK, success=true, message=Books Found Successfully, data=[BookResponse(bookName=life time of happiness, author=rashmita, category=sucess, price=20000.0, status=DELETED), BookResponse(bookName=Sorrow in my heart, author=pranima, category=sucess, price=20000.0, status=CREATED), BookResponse(bookName=summary of my life, author=rashmita, category=sucess, price=20000.0, status=CREATED), BookResponse(bookName=my success story, author=pranima, category=sucess, price=20000.0, status=CREATED), BookResponse(bookName=summary of my life, author=rashmita, category=sucess, price=20000.0, status=CREATED), BookResponse(bookName=summary of my life, author=rashmita, category=sucess, price=20000.0, status=CREATED)], timestamp=2025-07-31T09:45:04.936388900, statusCode=null)
+31/7/2025 09:45:04: AM [http-nio-8081-exec-1] INFO  c.b.bookstore.aop.AspectConfig -- time taken by execution(ServerResponse com.bookstore.bookstore.controller.BookController.getAllBooks(int,int,String,String)) is 242
+31/7/2025 09:45:04: AM [http-nio-8081-exec-1] INFO  c.b.bookstore.aop.AspectConfig -- executing around execution(ServerResponse com.bookstore.bookstore.controller.BookController.getAllBooks(int,int,String,String)) is ServerResponse(httpStatus=200 OK, success=true, message=Books Found Successfully, data=[BookResponse(bookName=life time of happiness, author=rashmita, category=sucess, price=20000.0, status=DELETED), BookResponse(bookName=Sorrow in my heart, author=pranima, category=sucess, price=20000.0, status=CREATED), BookResponse(bookName=summary of my life, author=rashmita, category=sucess, price=20000.0, status=CREATED), BookResponse(bookName=my success story, author=pranima, category=sucess, price=20000.0, status=CREATED), BookResponse(bookName=summary of my life, author=rashmita, category=sucess, price=20000.0, status=CREATED), BookResponse(bookName=summary of my life, author=rashmita, category=sucess, price=20000.0, status=CREATED)], timestamp=2025-07-31T09:45:04.936388900, statusCode=null)
+31/7/2025 09:47:46: AM [http-nio-8081-exec-6] INFO  c.b.bookstore.aop.AspectConfig -- executing execution(ServerResponse com.bookstore.bookstore.controller.BookController.creatdeleteeBank(BookRequest)) 
+31/7/2025 09:47:46: AM [http-nio-8081-exec-6] INFO  c.b.bookstore.aop.AspectConfig -- complete execution execution(ServerResponse com.bookstore.bookstore.controller.BookController.creatdeleteeBank(BookRequest)) is ServerResponse(httpStatus=200 OK, success=true, message=Book Created Successfully, data=null, timestamp=2025-07-31T09:47:46.773327400, statusCode=null)
+31/7/2025 09:47:46: AM [http-nio-8081-exec-6] INFO  c.b.bookstore.aop.AspectConfig -- time taken by execution(ServerResponse com.bookstore.bookstore.controller.BookController.creatdeleteeBank(BookRequest)) is 109
+31/7/2025 09:47:46: AM [http-nio-8081-exec-6] INFO  c.b.bookstore.aop.AspectConfig -- executing around execution(ServerResponse com.bookstore.bookstore.controller.BookController.creatdeleteeBank(BookRequest)) is ServerResponse(httpStatus=200 OK, success=true, message=Book Created Successfully, data=null, timestamp=2025-07-31T09:47:46.773327400, statusCode=null)
+31/7/2025 09:57:17: AM [http-nio-8081-exec-9] INFO  c.b.bookstore.aop.AspectConfig -- executing execution(ServerResponse com.bookstore.bookstore.controller.BookController.getAllBooks(int,int,String,String)) 
+31/7/2025 09:57:17: AM [http-nio-8081-exec-9] INFO  c.b.bookstore.aop.AspectConfig -- complete execution execution(ServerResponse com.bookstore.bookstore.controller.BookController.getAllBooks(int,int,String,String)) is ServerResponse(httpStatus=200 OK, success=true, message=Books Found Successfully, data=[BookResponse(bookName=life time of happiness, author=rashmita, category=sucess, price=20000.0, status=DELETED), BookResponse(bookName=Sorrow in my heart, author=pranima, category=sucess, price=20000.0, status=CREATED), BookResponse(bookName=summary of my life, author=rashmita, category=sucess, price=20000.0, status=CREATED), BookResponse(bookName=my success story, author=pranima, category=sucess, price=20000.0, status=CREATED), BookResponse(bookName=summary of my life, author=rashmita, category=sucess, price=20000.0, status=CREATED), BookResponse(bookName=summary of my life, author=rashmita, category=sucess, price=20000.0, status=CREATED), BookResponse(bookName=summary of my life, author=rashmita, category=sucess, price=20000.0, status=CREATED)], timestamp=2025-07-31T09:57:17.847339, statusCode=null)
+31/7/2025 09:57:17: AM [http-nio-8081-exec-9] INFO  c.b.bookstore.aop.AspectConfig -- time taken by execution(ServerResponse com.bookstore.bookstore.controller.BookController.getAllBooks(int,int,String,String)) is 22
+31/7/2025 09:57:17: AM [http-nio-8081-exec-9] INFO  c.b.bookstore.aop.AspectConfig -- executing around execution(ServerResponse com.bookstore.bookstore.controller.BookController.getAllBooks(int,int,String,String)) is ServerResponse(httpStatus=200 OK, success=true, message=Books Found Successfully, data=[BookResponse(bookName=life time of happiness, author=rashmita, category=sucess, price=20000.0, status=DELETED), BookResponse(bookName=Sorrow in my heart, author=pranima, category=sucess, price=20000.0, status=CREATED), BookResponse(bookName=summary of my life, author=rashmita, category=sucess, price=20000.0, status=CREATED), BookResponse(bookName=my success story, author=pranima, category=sucess, price=20000.0, status=CREATED), BookResponse(bookName=summary of my life, author=rashmita, category=sucess, price=20000.0, status=CREATED), BookResponse(bookName=summary of my life, author=rashmita, category=sucess, price=20000.0, status=CREATED), BookResponse(bookName=summary of my life, author=rashmita, category=sucess, price=20000.0, status=CREATED)], timestamp=2025-07-31T09:57:17.847339, statusCode=null)
+31/7/2025 09:59:31: AM [http-nio-8081-exec-5] INFO  c.b.bookstore.aop.AspectConfig -- executing execution(ServerResponse com.bookstore.bookstore.controller.BookController.creatdeleteeBank(BookRequest)) 
+31/7/2025 09:59:32: AM [http-nio-8081-exec-5] INFO  c.b.bookstore.aop.AspectConfig -- complete execution execution(ServerResponse com.bookstore.bookstore.controller.BookController.creatdeleteeBank(BookRequest)) is ServerResponse(httpStatus=200 OK, success=true, message=Book Created Successfully, data=null, timestamp=2025-07-31T09:59:32.014132300, statusCode=null)
+31/7/2025 09:59:32: AM [http-nio-8081-exec-5] INFO  c.b.bookstore.aop.AspectConfig -- time taken by execution(ServerResponse com.bookstore.bookstore.controller.BookController.creatdeleteeBank(BookRequest)) is 20
+31/7/2025 09:59:32: AM [http-nio-8081-exec-5] INFO  c.b.bookstore.aop.AspectConfig -- executing around execution(ServerResponse com.bookstore.bookstore.controller.BookController.creatdeleteeBank(BookRequest)) is ServerResponse(httpStatus=200 OK, success=true, message=Book Created Successfully, data=null, timestamp=2025-07-31T09:59:32.014132300, statusCode=null)
+31/7/2025 10:00:14: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 57720 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 10:00:14: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 10:00:14: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+31/7/2025 10:00:20: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 6.693 seconds (process running for 7.482)
+31/7/2025 10:00:30: AM [http-nio-8081-exec-1] INFO  c.b.bookstore.aop.AspectConfig -- executing execution(ServerResponse com.bookstore.bookstore.controller.BookController.createBank(BookRequest)) 
+31/7/2025 10:00:30: AM [http-nio-8081-exec-1] INFO  c.b.bookstore.aop.AspectConfig -- complete execution execution(ServerResponse com.bookstore.bookstore.controller.BookController.createBank(BookRequest)) is ServerResponse(httpStatus=200 OK, success=true, message=Book Created Successfully, data=null, timestamp=2025-07-31T10:00:30.618186600, statusCode=null)
+31/7/2025 10:00:30: AM [http-nio-8081-exec-1] INFO  c.b.bookstore.aop.AspectConfig -- time taken by execution(ServerResponse com.bookstore.bookstore.controller.BookController.createBank(BookRequest)) is 90
+31/7/2025 10:00:30: AM [http-nio-8081-exec-1] INFO  c.b.bookstore.aop.AspectConfig -- executing around execution(ServerResponse com.bookstore.bookstore.controller.BookController.createBank(BookRequest)) is ServerResponse(httpStatus=200 OK, success=true, message=Book Created Successfully, data=null, timestamp=2025-07-31T10:00:30.618186600, statusCode=null)
+31/7/2025 10:19:57: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 55896 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 10:19:57: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 10:19:57: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+31/7/2025 10:21:25: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 61484 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 10:21:25: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 10:21:25: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+31/7/2025 10:21:32: AM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+31/7/2025 10:21:33: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 9.327 seconds (process running for 11.247)
+31/7/2025 11:13:31: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 51496 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 11:13:31: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 11:13:31: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+31/7/2025 11:13:36: AM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+31/7/2025 11:13:37: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 7.233 seconds (process running for 8.949)
+31/7/2025 11:14:46: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 4696 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 11:14:46: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 11:14:46: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+31/7/2025 11:14:53: AM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+31/7/2025 11:14:55: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 11.376 seconds (process running for 13.283)
+31/7/2025 11:43:42: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 67228 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 11:43:42: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 11:43:42: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+31/7/2025 11:43:48: AM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+31/7/2025 11:43:49: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 8.079 seconds (process running for 9.572)
+31/7/2025 11:45:51: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 59504 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 11:45:51: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 11:45:51: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+31/7/2025 11:46:00: AM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+31/7/2025 11:46:02: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 11.797 seconds (process running for 14.128)
+31/7/2025 11:53:29: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 59388 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 11:53:29: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 11:53:29: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+31/7/2025 11:53:37: AM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+31/7/2025 11:53:39: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 11.202 seconds (process running for 13.062)
+31/7/2025 11:56:55: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 23452 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 11:56:55: AM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 11:56:55: AM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+31/7/2025 11:57:02: AM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+31/7/2025 11:57:04: AM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 10.121 seconds (process running for 12.434)
+31/7/2025 12:00:09: PM [main] INFO  c.b.b.BookstoreApplicationTests -- Starting BookstoreApplicationTests using Java 24.0.1 with PID 65900 (started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 12:00:09: PM [main] DEBUG c.b.b.BookstoreApplicationTests -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 12:00:09: PM [main] INFO  c.b.b.BookstoreApplicationTests -- The following 1 profile is active: "develop"
+31/7/2025 12:00:21: PM [main] INFO  c.b.b.BookstoreApplicationTests -- Started BookstoreApplicationTests in 14.409 seconds (process running for 17.33)
+31/7/2025 12:01:06: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 51096 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 12:01:06: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 12:01:06: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+31/7/2025 12:01:13: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+31/7/2025 12:01:14: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 9.045 seconds (process running for 10.887)
+31/7/2025 12:04:38: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 43412 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 12:04:38: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 12:04:38: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+31/7/2025 12:04:44: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+31/7/2025 12:04:45: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 7.439 seconds (process running for 8.733)
+31/7/2025 12:27:29: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 59564 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 12:27:29: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 12:27:29: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+31/7/2025 12:27:36: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+31/7/2025 12:27:37: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 9.924 seconds (process running for 11.512)
+31/7/2025 03:06:01: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 67896 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 03:06:01: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 03:06:01: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+31/7/2025 03:06:08: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+31/7/2025 03:06:09: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 8.586 seconds (process running for 9.78)
+31/7/2025 03:18:22: PM [main] INFO  c.b.b.BookstoreApplicationTests -- Starting BookstoreApplicationTests using Java 24.0.1 with PID 68412 (started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 03:18:22: PM [main] DEBUG c.b.b.BookstoreApplicationTests -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 03:18:22: PM [main] INFO  c.b.b.BookstoreApplicationTests -- The following 1 profile is active: "develop"
+31/7/2025 03:18:37: PM [main] INFO  c.b.b.BookstoreApplicationTests -- Started BookstoreApplicationTests in 15.631 seconds (process running for 17.413)
+31/7/2025 03:19:41: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 59900 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 03:19:41: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 03:19:41: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+31/7/2025 03:19:45: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+31/7/2025 03:19:46: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 6.043 seconds (process running for 7.247)
+31/7/2025 03:24:32: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Starting BookstoreApplication using Java 24.0.1 with PID 30280 (C:\Users\User\Desktop\study\bookstore\target\classes started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 03:24:32: PM [main] DEBUG c.b.bookstore.BookstoreApplication -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 03:24:32: PM [main] INFO  c.b.bookstore.BookstoreApplication -- The following 1 profile is active: "develop"
+31/7/2025 03:24:44: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+31/7/2025 03:24:48: PM [main] INFO  c.b.bookstore.BookstoreApplication -- Started BookstoreApplication in 17.335 seconds (process running for 18.91)
+31/7/2025 04:49:26: PM [main] INFO  c.b.b.s.c.UserControllerTest -- Starting UserControllerTest using Java 24.0.1 with PID 66336 (started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 04:49:26: PM [main] DEBUG c.b.b.s.c.UserControllerTest -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 04:49:26: PM [main] INFO  c.b.b.s.c.UserControllerTest -- The following 1 profile is active: "develop"
+31/7/2025 04:49:38: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+31/7/2025 04:49:40: PM [main] INFO  c.b.b.s.c.UserControllerTest -- Started UserControllerTest in 14.212 seconds (process running for 98.457)
+31/7/2025 04:50:51: PM [main] INFO  c.b.b.s.c.UserControllerTest -- Starting UserControllerTest using Java 24.0.1 with PID 59444 (started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 04:50:51: PM [main] DEBUG c.b.b.s.c.UserControllerTest -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 04:50:51: PM [main] INFO  c.b.b.s.c.UserControllerTest -- The following 1 profile is active: "develop"
+31/7/2025 04:51:01: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+31/7/2025 04:51:03: PM [main] INFO  c.b.b.s.c.UserControllerTest -- Started UserControllerTest in 12.896 seconds (process running for 44.332)
+31/7/2025 04:53:40: PM [main] INFO  c.b.b.s.c.UserControllerTest -- Starting UserControllerTest using Java 24.0.1 with PID 15904 (started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 04:53:40: PM [main] DEBUG c.b.b.s.c.UserControllerTest -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 04:53:40: PM [main] INFO  c.b.b.s.c.UserControllerTest -- The following 1 profile is active: "develop"
+31/7/2025 04:53:51: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+31/7/2025 04:53:54: PM [main] INFO  c.b.b.s.c.UserControllerTest -- Started UserControllerTest in 14.562 seconds (process running for 40.227)
+31/7/2025 05:37:23: PM [main] INFO  c.b.b.s.c.UserControllerTest -- Starting UserControllerTest using Java 24.0.1 with PID 58200 (started by User in C:\Users\User\Desktop\study\bookstore)
+31/7/2025 05:37:23: PM [main] DEBUG c.b.b.s.c.UserControllerTest -- Running with Spring Boot v3.5.4, Spring v6.2.9
+31/7/2025 05:37:23: PM [main] INFO  c.b.b.s.c.UserControllerTest -- The following 1 profile is active: "develop"
+31/7/2025 05:37:39: PM [main] DEBUG c.b.b.s.c.JwtAuthenticationFilter -- Filter 'jwtAuthenticationFilter' configured for use
+31/7/2025 05:37:41: PM [main] INFO  c.b.b.s.c.UserControllerTest -- Started UserControllerTest in 19.98 seconds (process running for 57.584)
